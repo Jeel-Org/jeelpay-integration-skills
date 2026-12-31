@@ -34,13 +34,18 @@ When a scenario redirects to the 3DS confirmation page, enter: **`Checkout1!`**
 
 ## Sandbox User Credentials
 
+Sandbox logins only work with whitelisted phone numbers. To whitelist yours, email
+**operations@jeel.co** with the Saudi mobile numbers you want to test with.
+
 When testing the buyer flow (login/registration on JeelPay's checkout page):
 
 | Field | Value |
 |-------|-------|
-| Phone number | Any valid Saudi mobile (e.g., `512345678`) |
-| OTP code | `3333` |
-| Passcode | `100000` |
+| Phone number | A whitelisted Saudi mobile number |
+| OTP code | Sent to the whitelisted number each time one is needed |
+| Passcode | The one you set after registering |
+
+Use a number you can receive messages on, because the OTP is no longer a fixed code.
 
 ## Switching to Production
 
